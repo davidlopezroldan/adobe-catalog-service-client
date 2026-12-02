@@ -72,6 +72,9 @@ media/icons/    Favicons e iconos de la aplicación
 
 ## Changelog
 
+### 2026-12-02
+- Add scrolling to the facets modal so all facets are reachable with the grid scrolling below the fixed title
+
 ### 2026-10-31
 - Add customizable product detail view with stacked or tabbed layout, section visibility, order and default open state, saved per browser
 - Add attribute search in the product detail modal
